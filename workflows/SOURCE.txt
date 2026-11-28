@@ -1,0 +1,4 @@
+Official Comfy-Org workflow_templates
+Commit: 5a0d3d5fe921e72d3dfcaa6627f45ee95bacd150
+Path: templates/video_wan2_2_5B_ti2v.json
+Source repository license applies; see upstream LICENSE.
