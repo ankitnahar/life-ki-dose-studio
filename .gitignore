@@ -1,0 +1,14 @@
+runtime/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.mp4
+*.wav
+*.mp3
